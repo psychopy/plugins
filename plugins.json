@@ -607,5 +607,28 @@
       "egi",
       "netstation"
     ]
+  },
+  {
+    "pipname": "psychopy-pyomotion",
+    "name": "PyoMotion",
+    "author": {
+      "name": "ulasdilek",
+      "email": "ulas.dilek@bilkent.edu.tr",
+      "github": "ulasdilek",
+      "avatar": "https://github.com/ulasdilek.png"
+    },
+    "icon": "https://plugins.psychopy.org/_static/plugin-icons/psychopy-pyomotion.png",
+    "description": "Builder component for showing biological motion (point-light displays) from motion-capture files: C3D, TRC, BVH and BioMotion toolbox data3d.",
+    "homepage": "https://github.com/ulasdilek/psychopy-pyomotion",
+    "docs": "https://ulasdilek.github.io/psychopy-pyomotion/",
+    "repo": "https://github.com/ulasdilek/psychopy-pyomotion",
+    "keywords": [
+      "biological motion",
+      "point-light",
+      "motion capture",
+      "mocap",
+      "vision",
+      "stimuli"
+    ]
   }
 ]
